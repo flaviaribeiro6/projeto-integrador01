@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos de Maquiagem</title>
+
+    <style>
+
+        /* ===== ESTILOS GERAIS ===== */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #ffe3ee, #ffffff);
+            margin: 0;
+            color: #333;
+            scroll-behavior: smooth; /* Rolagem suave */
+        }
+
+        /* ANIMAÇÃO BASE DE ENTRADA */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInMove 1s ease forwards;
+        }
+
+        @keyframes fadeInMove {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, #ff5c8d, #ec407a);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            animation: fadeInMove 1.2s ease forwards;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        /* ===== MENU ===== */
+        nav {
+            background-color: #f8bbd0;
+            padding: 12px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: #880e4f;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ec407a;
+            text-shadow: 0 0 8px rgba(236, 64, 122, 0.6);
+        }
+
+        /* ===== SEÇÕES ===== */
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            animation: fadeInMove 1s ease forwards;
+        }
+
+        h2 {
+            color: #d81b60;
+            border-left: 5px solid #f48fb1;
+            padding-left: 10px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+
+        /* ===== PRODUTOS ===== */
+        .produto {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 15px;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .produto:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background-color: #fff5fa;
+        }
+
+        .produto img {
+            width: 130px;
+            height: 130px;
+            border-radius: 12px;
+            margin-right: 25px;
+            object-fit: cover;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .produto:hover img {
+            transform: rotate(2deg) scale(1.05);
+        }
+
+        /* ===== GALERIA ===== */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .galeria img {
+            width: 220px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+            transition: transform 0.4s, filter 0.4s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.12);
+            filter: brightness(1.2);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #f8bbd0;
+            text-align: center;
+            padding: 20px;
+            color: #4a148c;
+            font-weight: bold;
+            margin-top: 40px;
+            animation: fadeInMove 1s ease forwards;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1> Produtos de Maquiagem </h1>
+        <p>Descubra os principais itens para realçar sua beleza!</p>
+    </header>
+
+    <nav>
+        <a href="#pele">Pele</a>
+        <a href="#olhos">Olhos</a>
+        <a href="#labios">Lábios</a>
+        <a href="#galeria">Galeria</a>
+    </nav>
+
+    <!-- ===== SEÇÃO PELE ===== -->
+    <section id="pele" class="fade-in">
+        <h2>Produtos para a Pele</h2>
+
+        <div class="produto">
+            <img src="base.jpg" alt="Base de maquiagem">
+            <p><strong>Base:</strong> Uniformiza o tom da pele e cobre pequenas imperfeições.</p>
+        </div>
+
+        <div class="produto">
+            <img src="corretivo.jpg" alt="Corretivo">
+            <p><strong>Corretivo:</strong> Ideal para cobrir olheiras e manchas.</p>
+        </div>
+
+        <div class="produto">
+            <img src="po compacto.jpg" alt="Pó compacto">
+            <p><strong>Pó compacto:</strong> Sela a maquiagem e controla a oleosidade.</p>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO OLHOS ===== -->
+    <section id="olhos" class="fade-in">
+        <h2>Produtos para os Olhos</h2>
+
+        <div class="produto">
+            <img src="sombra.jpg" alt="Sombra">
+            <p><strong>Sombra:</strong> Realça o olhar com cores e profundidade.</p>
+        </div>
+
+        <div class="produto">
+            <img src="rimel.jpg" alt="Máscara de cílios">
+            <p><strong>Máscara de cílios:</strong> Alongamento e volume para os cílios.</p>
+        </div>
+
+        <div class="produto">
+            <img src="deniliador.jpg" alt="Delineador">
+            <p><strong>Delineador:</strong> Define os olhos e cria looks marcantes.</p>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO LÁBIOS ===== -->
+    <section id="labios" class="fade-in">
+        <h2>Produtos para os Lábios</h2>
+
+        <div class="produto">
+            <img src="batom.jpg" alt="Batom">
+            <p><strong>Batom:</strong> Clássico e essencial para destacar os lábios.</p>
+        </div>
+
+        <div class="produto">
+            <img src="gloss.jpg" alt="Gloss">
+            <p><strong>Gloss:</strong> Dá brilho e volume aos lábios.</p>
+        </div>
+
+        <div class="produto">
+            <img src="lapis de boca.jpg" alt="Lápis labial">
+            <p><strong>Lápis labial:</strong> Define o contorno e aumenta a fixação.</p>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO GALERIA ===== -->
+    <section id="galeria" class="fade-in">
+        <h2>Galeria de Produtos</h2>
+
+        <div class="galeria">
+            <img src="produtos make.jpg" alt="Produtos de maquiagem">
+            <img src="pincel.jpg" alt="Pincéis de maquiagem">
+            <img src="paleta sombra.jpg" alt="Paleta de sombras">
+            <img src="cilios.jpg" alt="Cílios e máscara">
+        </div>
+    </section>
+
+    <footer>
+         Beleza é se sentir bem com você mesma 
+    </footer>
+
+</body>
+</html>
